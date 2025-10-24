@@ -1,0 +1,18 @@
+# Core bot framework
+pyrogram==2.0.106
+tgcrypto==1.2.5
+
+# Telegram Bot API wrapper (if you’re using TeleBot instead of Pyrogram)
+pyTelegramBotAPI==4.14.0
+
+# Async HTTP requests (Pyrogram depends on this)
+aiohttp==3.9.5
+
+# Database
+aiosqlite==0.19.0
+sqlite-utils==3.36
+
+# Utilities
+pyaes==1.6.1
+requests==2.31.0
+pytz==2024.1
